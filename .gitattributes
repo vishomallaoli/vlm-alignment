@@ -1,0 +1,3 @@
+# Preserve binary research artifacts without text or line-ending conversion.
+*.pdf binary
+*.png binary
