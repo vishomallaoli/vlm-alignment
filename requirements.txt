@@ -1,0 +1,4 @@
+# Analysis and CPU synthetic self-test. Exact versions were not recorded.
+numpy
+POT
+matplotlib

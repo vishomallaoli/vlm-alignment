@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Generated data, features and experimental runs
+/runs/
+/coco/
+/feats/
+*.npy
+*.npz
